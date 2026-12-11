@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YOLO pretrained weights (auto-downloaded at runtime)
+*.pt
+*.onnx
+
+# Local video inputs & generated outputs
+data/*.mp4
+data/*.avi
+data/*.mov
+outputs/*.csv
+outputs/*.mp4
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
